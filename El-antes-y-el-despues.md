@@ -16,13 +16,13 @@ Antes y despues ![](https://commons.wikimedia.org/wiki/File:Olivia_Boteler_Porte
 
 
 
-Control de versiones
+**Control de versiones**
 En el controlador de versiones el requisito indispensable es la posibilidad de que cada usuario pueda programar su parte y pueda juntarla una vez terminada, con las demas partes.
 Se busca tambien, un software facil de usar y a ser posible que tenga un servicio web.
 Todos los  miembros del grupo han usado anteriormente github, por lo que no se ha pensado en otra posibilidad en cuanto al control de versiones del proyecto.
 Es una herramienta facil de usar y ahorra tiempo en formación, puesto  que todos los miembros del grupo conocen la web y han trabajado previamente con ella.
 
-Gestor documental
+**Gestor documental**
 
 Requisitos a cumplir:
 - Posibilidad de editar archivo online.
