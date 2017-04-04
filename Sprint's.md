@@ -20,6 +20,6 @@ Planifinación : Hacer el movimiento de las fichas y tests
 Realidad : ?
 
 4. Sprint
-30 de marzo – 12 de abril
-Planificación: ?
+30 de marzo – 9 de abril
+Planificación: Terminar proyecto
 Realidad : 
