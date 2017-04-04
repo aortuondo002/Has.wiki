@@ -1,6 +1,7 @@
 Hasami Shogi
 
 Nombres  
+
 	Ander Uribarri 
 
 	Aitor Ortuondo 
