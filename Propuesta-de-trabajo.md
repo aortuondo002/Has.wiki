@@ -2,8 +2,11 @@ Hasami Shogi
 
 Nombres  
 	Ander Uribarri 
+
 	Aitor Ortuondo 
+
 	Bingen Ros 
+
 
 Breve descripción: 
 	Vamos a implementar en java el juego hasami shogi.
