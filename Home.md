@@ -1,2 +1,1 @@
-Welcome to the Has wiki!
-Proceso de desarrollo
+Bienvenido a la wikia de Hasami Shogi!
