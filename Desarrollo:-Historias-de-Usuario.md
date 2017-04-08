@@ -9,7 +9,7 @@
 
 ## Duracion estimada de historias de usuario
 
-1. 1 semana. (10 Horas)
+1. 2 semanas. (10 Horas por semana)
 2. 4 horas. 
 3. 4 horas.
 4. 4 horas.
