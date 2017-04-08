@@ -26,7 +26,12 @@ Para editar y compartir este archivo se ha usado la wiki de github
 Evalución (despues)
 
 
-## Control de versiones
+### Control de versiones
 
+#Github : 
+
+A pesar de conocer la herramienta hemos tenido problemas graves con la gestión del software al principio del proyecto.
+Tras unos cuantos fracasos de proyecto conseguimos estabilizarlo y desde ese momento ha cumplido todos nuestros requisitos.
+Se ha podido trabajar en paralelo sin problema usando la herramienta github una vez solucionados todos los problemas, que nosotros mismos creamos. En definitiva, github es una herramienta competente y con  muchos recursos. En un proyecto de estas caracteristicas volveriamos a usarla.
 
 ### Gestor documental
