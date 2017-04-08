@@ -1,6 +1,6 @@
 # Evaluación del opciones: Control de versiones
 
-## Control de versiones
+### Control de versiones
 
 En el controlador de versiones el requisito indispensable es la posibilidad de que cada usuario pueda programar su parte y pueda juntarla una vez terminada, con las demas partes.
 Se busca tambien, un software facil de usar y a ser posible que tenga un servicio web.
@@ -35,3 +35,7 @@ Tras unos cuantos fracasos de proyecto conseguimos estabilizarlo y desde ese mom
 Se ha podido trabajar en paralelo sin problema usando la herramienta github una vez solucionados todos los problemas, que nosotros mismos creamos. En definitiva, github es una herramienta competente y con  muchos recursos. En un proyecto de estas caracteristicas volveriamos a usarla.
 
 ### Gestor documental
+
+Tras haber usado github como herramienta de gestor documental, nuestras valoraciones son positivas respecto a la herramienta.
+Es facil de usar y se puede acceder a ella desde cualquier dispositibo con conexión a internet.
+Ha cumplido todos nuestros requisitos y en un proyecto futuro, volveriamos a usarla.
