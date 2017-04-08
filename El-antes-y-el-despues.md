@@ -24,3 +24,9 @@ Para editar y compartir este archivo se ha usado la wiki de github
 
 
 Evalución (despues)
+
+
+## Control de versiones
+
+
+### Gestor documental
