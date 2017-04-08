@@ -1,5 +1,5 @@
 # Evaluación del opciones: Control de versiones
-
+## Requisitos (Antes)
 ### Control de versiones
 
 En el controlador de versiones el requisito indispensable es la posibilidad de que cada usuario pueda programar su parte y pueda juntarla una vez terminada, con las demas partes.
@@ -23,7 +23,7 @@ Para editar y compartir este archivo se ha usado la wiki de github
 
 
 
-Evalución (despues)
+## Evalución (despues)
 
 
 ### Control de versiones
