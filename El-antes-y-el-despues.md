@@ -38,4 +38,5 @@ Se ha podido trabajar en paralelo sin problema usando la herramienta github una 
 
 Tras haber usado github como herramienta de gestor documental, nuestras valoraciones son positivas respecto a la herramienta. Tiene un editor online muy comodo de usar e intuitivo.
 Es facil de usar y se puede acceder a ella desde cualquier dispositibo con conexión a internet.
+La única pega que hemos encontrado es que no es facil gestionar imagenes desde la wiki.
 Ha cumplido todos nuestros requisitos y en un proyecto futuro, volveriamos a usarla.
