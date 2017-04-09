@@ -143,7 +143,9 @@ Se ha usado github como herramienta de control de versiones y gestor documental.
 La experiencia ha sido buena y se seguirá planteando para usarse en futuros proyectos.
  
 https://es.wikipedia.org/wiki/Archivo:Tomato.png
+
 https://ca.wikipedia.org/wiki/Fitxer:Icone_pdt.png
+
 https://es.creativecommons.org/blog/licencias/
 
 
