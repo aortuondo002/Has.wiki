@@ -54,7 +54,7 @@ Diseñar, implementar y probar el método o métodos para cargar el estado de la
 Participantes : Aitor y  Ander
 Duración : 8 Horas
 ### Memoria
-            Escribir la memoria
+Escribir la memoria
 Participantes : Bingen
 Duración : 15 Horas
 ### Configurar github
