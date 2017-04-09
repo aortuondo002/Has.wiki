@@ -1,5 +1,5 @@
 //La memoria buena esta en google drive
-#Hasami shogi
+# Hasami shogi
 
 
 
@@ -8,7 +8,7 @@ Bingen Ros
 Aitor Ortuondo
 Ander Uribarri
 
-##Resumen
+## Resumen
  
 El proyecto consiste en la  implementación en java el juego hasami shogi. Un juego de tablero muy parecido a las damas. Consiste en comer todas las fichas del rival o alinear 5 fichas seguidas en la parte central del tablero. Es una versión simplificada del juego de estrategia japones shogi.
 Se mostrara por pantalla un tablero y se jugará desde ahí usando clicks del ratón.
@@ -16,54 +16,54 @@ Se implementará usando eclipse, en su versión neon, y usando java 8.
 Usa una base de datos para guardar partidas y datos de los jugadores, a su vez usa imágenes sin copyright como fichas del tablero.
  
  
-##Antecedentes
+## Antecedentes
 Como referencia para la implementación, se ha usado un ajedrez.
 Se ha modificado el tablero y las piezas para adecuarlo al hasami shogi.
 El diseño de las fichas no se ha sacado del juego tradicional y se ha optado por una versión más “fresca” y cómica para estas.
  
 
  
-##Tareas
+## Tareas
  
-###Sacar el juego por UI.
+### Sacar el juego por UI.
 Diseñar el tablero de juego y sacarlo por pantalla para que el usuario pueda verlo y en un futuro interactuar con él.
 Participantes : Aitor,  Ander y Bingen
 Duración : 20 Horas
-###Cargar botones de equipos.
+### Cargar botones de equipos.
 Diseñar, implementar y hacer los test de los botones necesarios para el juego.
 Participantes : Ander y Bingen
 Duración : 4 Horas
-###Crear turnos para 2 jugadores.
+### Crear turnos para 2 jugadores.
 Implementar la rotación de los turnos de los jugadores
 Participantes : Ander y Aitor
 Duración : 4 Horas
-###Sacar el reloj de duración.
+### Sacar el reloj de duración.
 Diseñar, implementar y hacer las pruebas del reloj que marca la duración de cada turno.
 Participantes : Bingen y Aitor
 Duración : 4 Horas
-###Crear base de datos local.
+### Crear base de datos local.
 Diseñar,  implementar  y probar la base de datos.
 Participantes : Aitor,  Ander y Bingen
 Duración : 8 Horas
-###Guardar partida.
+### Guardar partida.
 Diseñar, implementar y probar el método o métodos para guardar el estado de la partida.
 Participantes : Aitor y  Ander
 Duración : 8 Horas
-###Cargar partida.
+### Cargar partida.
 Diseñar, implementar y probar el método o métodos para cargar el estado de la partida a un tablero.
 Participantes : Aitor y  Ander
 Duración : 8 Horas
-###Memoria
+### Memoria
             Escribir la memoria
 Participantes : Bingen
 Duración : 15 Horas
-###Configurar github
+### Configurar github
 Configurar github en los equipos de los participantes para poder sincronizarse con el proyecto.
 Participantes : Aitor,  Ander y Bingen
 Duración : 2 Horas
  
  
-##Memoria técnica
+## Memoria técnica
 
 
 Toda la aplicación está en una sola clase
@@ -74,20 +74,20 @@ Está todo el código comentado para que cualquiera que lea el código entienda 
 
 
 
-##Apartado legal
+## Apartado legal
 
 Se ha elegido licenciar con la siguiente licencia de creative commons (CC) :
 
 
-###Reconocimiento (by):
+### Reconocimiento (by):
  Se permite cualquier explotación de la obra, incluyendo una finalidad comercial, así como la creación de obras derivadas, la distribución de las cuales también está permitida sin ninguna restricción.
  Significa : 
-###Reconocimiento (Attribution):
+### Reconocimiento (Attribution):
  En cualquier explotación de la obra autorizada por la licencia hará falta reconocer la autoría.
 
 
 
-##Evaluación económica
+## Evaluación económica
 Se ha investigado el mercado de videojuegos de juegos de mesa, y se ha llegado a la conclusión de que se usará una página web como método de distribución del juego.
 La descarga de este no tendrá costo alguno.
 Las primeras semanas del juego se usará una versión “limpia”.
@@ -101,7 +101,7 @@ Un ejemplo de cómo podría ser el juego con anuncios.
 
 
 
-##Conclusión
+## Conclusión
  
 Se ha implementado un juego de mesa clásico en java, con el propósito de dar a conocer el grupo de desarrollo para que los siguientes proyectos sean más conocidos y sea más fácil recuperar la inversión e incluso conseguir beneficios. Además de esto el equipo ha cogido experiencia y conocimientos que podrá poner a prueba en los siguientes trabajos.
 No ha dado tiempo a implementar todo lo previsto. Otras cosas se han implementado pero se han quitado por falta de pruebas.
@@ -113,7 +113,7 @@ Se ha usado github como herramienta de control de versiones y gestor documental.
 La experiencia ha sido buena y se seguirá planteando para usarse en futuros proyectos.
  
  
-##Bibliografía
+## Bibliografía
 
 Se ha usado github como herramienta de control de versiones y gestor documental.
 La experiencia ha sido buena y se seguirá planteando para usarse en futuros proyectos.
