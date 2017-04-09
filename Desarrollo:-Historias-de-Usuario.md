@@ -8,7 +8,7 @@
 7. Cargar partida.
 8. Memoria
 9. Configurar github
-10. Base de datos
+
 
 ## Duracion estimada de historias de usuario
 
@@ -21,4 +21,3 @@
 7. 8 horas.
 8. 15 horas
 9. 2 horas.
-10. 15 horas
