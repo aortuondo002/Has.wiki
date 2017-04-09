@@ -19,7 +19,7 @@ Realidad: Todo
 3. Sprint
 15 de marzo – 29 de marzo 
 Planifinación : Hacer el movimiento de las fichas y tests. 
-Realidad : ?
+Realidad : Hecho el movimiento
 
 4. Sprint
 30 de marzo – 9 de abril
