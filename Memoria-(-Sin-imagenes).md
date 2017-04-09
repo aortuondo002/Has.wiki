@@ -44,47 +44,47 @@ Participantes : Ander y Aitor
 Duración : 4 Horas
 
 ### Sacar el reloj de duración.
-Diseñar, implementar y hacer las pruebas del reloj que marca la duración de cada turno.
+  Diseñar, implementar y hacer las pruebas del reloj que marca la duración de cada turno.
 
-Participantes : Bingen y Aitor
+  Participantes : Bingen y Aitor
 
-Duración : 4 Horas
+  Duración : 4 Horas
 
 ### Crear base de datos local.
-Diseñar,  implementar  y probar la base de datos.
+  Diseñar,  implementar  y probar la base de datos.
 
-Participantes : Aitor,  Ander y Bingen
+  Participantes : Aitor,  Ander y Bingen
 
-Duración : 8 Horas
+  Duración : 8 Horas
 
 ### Guardar partida.
 
-Diseñar, implementar y probar el método o métodos para guardar el estado de la partida.
+  Diseñar, implementar y probar el método o métodos para guardar el estado de la partida.
 
-Participantes : Aitor y  Ander
+  Participantes : Aitor y  Ander
 
-Duración : 8 Horas
+  Duración : 8 Horas
 
 ### Cargar partida.
-Diseñar, implementar y probar el método o métodos para cargar el estado de la partida a un tablero.
+  Diseñar, implementar y probar el método o métodos para cargar el estado de la partida a un tablero.
 
-Participantes : Aitor y  Ander
+  Participantes : Aitor y  Ander
 
-Duración : 8 Horas
+  Duración : 8 Horas
 
 ### Memoria
-Escribir la memoria
+  Escribir la memoria
 
-Participantes : Bingen
+  Participantes : Bingen
 
-Duración : 15 Horas
+  Duración : 15 Horas
 
 ### Configurar github
-Configurar github en los equipos de los participantes para poder sincronizarse con el proyecto.
+  Configurar github en los equipos de los participantes para poder sincronizarse con el proyecto.
 
-Participantes : Aitor,  Ander y Bingen
+  Participantes : Aitor,  Ander y Bingen
 
-Duración : 2 Horas
+  Duración : 2 Horas
  
  
 ## Memoria técnica
